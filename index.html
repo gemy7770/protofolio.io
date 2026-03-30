@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAMAL MOHAMED | Portfolio</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("portfolio-theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="pageOverlay" class="page-overlay" aria-hidden="true"></div>
+  <div id="pageRoot" class="page-root">
+  <nav id="siteNav" class="navbar navbar-expand-lg navbar-dark sticky-top custom-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">GM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 py-2 py-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ps-lg-3 mt-2 mt-lg-0">
+            <button type="button" id="themeToggle" class="btn btn-theme-toggle" aria-label="Switch to light mode" title="Light / Dark mode">
+              <span class="theme-icon-sun" aria-hidden="true">☀</span>
+              <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <p class="text-uppercase small text-accent mb-2">Hello, I'm</p>
+          <h1 class="display-5 fw-bold mb-2">GAMAL MOHAMED</h1>
+          <h2 class="hero-title mb-3">Front-End Developer</h2>
+          <p class="hero-text mb-3">
+            I build responsive, user-friendly interfaces with HTML, CSS, and JavaScript — and I keep learning every day.
+            Currently a student at <strong class="text-main-soft">WE School</strong>, focused on turning clean design into solid code.
+          </p>
+          <ul class="hero-bullets mb-4">
+            <li>Landing pages, portfolios, and small business sites</li>
+            <li>Bootstrap &amp; Tailwind for fast, consistent layouts</li>
+            <li>WordPress when clients need an easy-to-manage site</li>
+          </ul>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-accent" href="projects.html">View Projects</a>
+            <a class="btn btn-outline-light" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-visual">
+            <span class="hero-deco hero-deco-1" aria-hidden="true">&lt;/&gt;</span>
+            <span class="hero-deco hero-deco-2" aria-hidden="true">&gt;</span>
+            <span class="hero-deco hero-deco-3" aria-hidden="true">{ }</span>
+            <span class="hero-deco hero-deco-4" aria-hidden="true">&lt;</span>
+            <span class="hero-glow hero-glow-1" aria-hidden="true"></span>
+            <span class="hero-glow hero-glow-2" aria-hidden="true"></span>
+            <div class="hero-photo-ring">
+              <div class="hero-photo-inner">
+                <img src="WhatsApp Image 2026-03-30 at 8.52.41 PM.jpeg" alt="Gamal Mohamed — Front-End Developer" width="400" height="500" class="hero-image">
+              </div>
+            </div>
+            <p class="hero-caption text-center small mb-0">Front-End developer · WE School</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="skills-strip">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <span class="skill-pill">HTML</span>
+        <span class="skill-pill">CSS</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">Bootstrap</span>
+        <span class="skill-pill">Tailwind</span>
+        <span class="skill-pill">WordPress</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-section-lg">
+    <div class="container">
+      <div class="section-head mb-5">
+        <p class="text-accent small text-uppercase mb-2">At a glance</p>
+        <h3 class="fw-bold mb-2">Quick overview</h3>
+        <p class="text-muted mb-0 max-w-prose">A short summary of what I do, where I study, and what I am working toward.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="glass-card h-100 p-4">
+            <h5>Front-End track</h5>
+            <p class="mb-0">Hands-on training in layout, components, and interactivity. I practice with real pages and refine accessibility, spacing, and performance.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card h-100 p-4">
+            <h5>Education</h5>
+            <p class="mb-0">Studying at WE School with a focus on modern web stacks, teamwork, and delivering projects that match industry expectations.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card h-100 p-4">
+            <h5>Goals</h5>
+            <p class="mb-0">Ship fast, mobile-first sites with clear UX, maintainable code, and smooth handoff when working with designers or clients.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <p class="mb-0">© <span id="year"></span> GAMAL MOHAMED</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-sm btn-outline-light" href="tel:01122582636">Call</a>
+        <a class="btn btn-sm btn-success" href="https://wa.me/201122582636" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="social-link" href="https://www.instagram.com/gamalmohamedst1?igsh=MXFwbHVvbHNnOXh1Mw==" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="social-link" href="https://www.facebook.com/profile.php?id=100080937114448" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="social-link" href="https://www.linkedin.com/in/gamal-mohamed-7a1b193b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="social-link" href="https://github.com/gemy7770" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
